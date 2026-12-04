@@ -16,29 +16,29 @@ gui:
   scrollHeight: 30
   theme:
     activeBorderColor:
-      - "#f7bb70"
+      - "#ffb68d"
       - bold
     inactiveBorderColor:
-      - "#9c8e80"
+      - "#9f8d84"
     searchingActiveBorderColor:
-      - "#bacd9f"
+      - "#cdc991"
       - bold
     optionsTextColor:
-      - "#dec2a2"
+      - "#e5beaa"
     selectedLineBgColor:
       - "#303030"
     inactiveViewSelectedLineBgColor:
-      - "#211a13"
+      - "#221a15"
     cherryPickedCommitFgColor:
-      - "#263514"
+      - "#333208"
     cherryPickedCommitBgColor:
-      - "#bacd9f"
+      - "#cdc991"
     markedBaseCommitFgColor:
-      - "#3f2d17"
+      - "#432b1d"
     markedBaseCommitBgColor:
-      - "#dec2a2"
+      - "#e5beaa"
     unstagedChangesColor:
       - "#ffb4ab"
     defaultFgColor:
-      - "#eee0d4"
+      - "#f0dfd7"
 # <<< serpantinum theme <<<

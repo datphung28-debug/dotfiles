@@ -1,151 +1,3 @@
-/* =========================================================
-   userChrome.css — Firefox UI customization
-   Profile: ics822rs.default-release
-   Layout: URL/search bar (LEFT) + tabs (RIGHT) on the SAME row
-   Background: #000000
-   ========================================================= */
-
-/* Base color for the theme (forced to pure black) */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --accent-color: #000000;
-    color-scheme: dark; /* force dark chrome so text/icons stay readable on black */
-  }
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    --accent-color: #000000;
-    color-scheme: dark; /* keeps chrome text/icons readable on black */
-  }
-}
-
-/* Black for the URL/search box and tabs, with readable contrast */
-:root {
-  --box-bg: #000000;          /* normal */
-  --box-bg-hover: #1a1a1a;    /* tab hover */
-  --box-bg-selected: #000000; /* active tab */
-  --box-text: #ffffff;        /* text/icons inside the boxes */
-  --box-border: #8a8a8a;      /* visible border on black */
-  --chrome-content-separator-color: #000000 !important;
-}
-
-/*====== Aesthetics ======*/
-
-#navigator-toolbox {
-  border-bottom: none !important;
-  background: #000000 !important;
-  border-color: #000000 !important;
-  box-shadow: 0 1px #000000 !important;
-}
-
-/* Remove Firefox's separator under the chrome so the toolbar and page meet cleanly */
-#navigator-toolbox::after,
-#TabsToolbar,
-#nav-bar {
-  border-bottom: none !important;
-  box-shadow: none !important;
-  border-color: #000000 !important;
-}
-
-/* Tab strip (Firefox 159 has no #titlebar anymore) */
-#TabsToolbar {
-  background: var(--accent-color) !important;
-}
-
-/* Sets the toolbar color */
-toolbar#nav-bar {
-  background: var(--accent-color) !important;
-  box-shadow: none !important;
-}
-
-/* Sets the URL bar color (black, white text, visible border) */
-#urlbar {
-  background: var(--box-bg) !important;
-  color: var(--box-text) !important;
-  border-radius: 0 !important;
-  --toolbar-field-background-color: var(--box-bg) !important;
-  --toolbar-field-focus-background-color: var(--box-bg) !important;
-  --toolbar-field-text-color: var(--box-text) !important;
-  --toolbar-field-text-color-focus: var(--box-text) !important;
-  --toolbar-field-border-color: var(--box-border) !important;
-  --toolbar-field-border-color-focus: var(--box-border) !important;
-  --urlbar-background-color: var(--box-bg) !important;
-  --urlbar-background-color-focus: var(--box-bg) !important;
-  --urlbar-background-outline-focused: none !important;
-  /* 8px rounded corners everywhere (box + results dropdown) */
-  --urlbar-border-radius: 8px !important;
-  --urlbar-inner-border-radius: 8px !important;
-  --urlbar-background-border-radius: 8px !important;
-  --urlbar-background-border-top-radius-open: 8px !important;
-  --urlbarview-border-radius: 8px !important;
-}
-
-#urlbar-background,
-.urlbar-background,
-#urlbar[breakout][breakout-extend] > #urlbar-background,
-#urlbar[breakout][breakout-extend] > .urlbar-background {
-  background: var(--box-bg) !important;
-  border: 1px solid transparent !important; /* border only while in use */
-  border-radius: 8px !important;
-  box-shadow: none !important;
-}
-
-/* Show the border only when the search box is focused / open */
-#urlbar[focused] > #urlbar-background,
-#urlbar[open] > #urlbar-background,
-#urlbar[breakout-extend] > #urlbar-background,
-#urlbar[focused] > .urlbar-background,
-#urlbar[open] > .urlbar-background,
-#urlbar[breakout-extend] > .urlbar-background,
-#urlbar:focus-within > .urlbar-background {
-  border-color: var(--box-border) !important;
-}
-
-#urlbar-input-container {
-  border: none !important;
-  border-radius: 8px !important;
-}
-
-/*====== Tabs: 8px corners, black, white text, border on active tab only ======*/
-
-#tabbrowser-tabs {
-  --tab-border-radius: 8px !important;
-  --tab-background-color: var(--box-bg) !important;
-  --tab-background-color-hover: var(--box-bg-hover) !important;
-  --tab-background-color-selected: var(--box-bg-selected) !important;
-  --tab-text-color: var(--box-text) !important;
-  --tab-text-color-hover: var(--box-text) !important;
-  --tab-text-color-selected: var(--box-text) !important;
-  --tab-border-color: transparent !important;
-  --tab-border-color-hover: transparent !important;
-  --tab-border-color-selected: var(--box-border) !important;
-}
-
-.tabbrowser-tab,
-.tab-background {
-  border-radius: 8px !important;
-}
-
-.tab-background {
-  border: 1px solid transparent !important; /* no border on inactive tabs */
-}
-
-/* Active tab: show the dark border */
-.tabbrowser-tab[selected] .tab-background {
-  border-color: var(--box-border) !important;
-}
-
-.tab-close-button {
-  color: var(--box-text) !important;
-}
-
-/* New-tab "+" button: rounded to match the tabs */
-#tabs-newtab-button,
-#new-tab-button {
-  border-radius: 8px !important;
-}
-
 /*====== UI Settings ======*/
 
 :root {
@@ -167,16 +19,16 @@ toolbar#nav-bar {
   display: flex !important;
   flex: 0 0 auto !important;
   order: 2 !important;
-  color: var(--box-border) !important;
-  fill: var(--box-border) !important;
+  color: #8a8a8a !important;
+  fill: #8a8a8a !important;
 }
 
 /* Match the Downloads icon to the Extensions icon */
 #downloads-button,
 #downloads-button .toolbarbutton-icon,
 #unified-extensions-button .toolbarbutton-icon {
-  color: var(--box-border) !important;
-  fill: var(--box-border) !important;
+  color: #8a8a8a !important;
+  fill: #8a8a8a !important;
 }
 
 /* The collapsed menu bar is still a flex item (height 0 but ~570px wide),
@@ -280,18 +132,9 @@ toolbar#nav-bar {
   display: none !important;
 }
 
-/* Hide the window close button (the round "x" at the far right) */
 .titlebar-close,
 .titlebar-button.titlebar-close {
   display: none !important;
-}
-
-/* Uncomment to hide ALL window buttons (minimize / maximize / close):
-.titlebar-buttonbox-container { display: none !important; }
-*/
-
-#nav-bar {
-  box-shadow: none !important;
 }
 
 /* Remove "padding" left and right from tabs */
