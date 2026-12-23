@@ -1,0 +1,368 @@
+{
+  "general": {
+    "language": "en",
+    "avatarPath": "/home/admin/Pictures/l81owGC4.jpg",
+    "muteSfx": true,
+    "weatherInterval": 10,
+    "weatherUnit": "metric",
+    "location": {
+      "ip": "116.96.44.165",
+      "latitude": 21.0184,
+      "longitude": 105.8461,
+      "city": "Hanoi",
+      "region": "Hanoi",
+      "region_code": "HN",
+      "country_name": "Vietnam",
+      "country_code": "VN",
+      "postal": "100000",
+      "timezone": "Asia/Bangkok",
+      "utc_offset": null,
+      "currency": "VND",
+      "languages": null,
+      "asn": "AS7552 Viettel Group",
+      "org": "VIETTEL",
+      "source": "ip-api.com",
+      "updated_at": 1789899202
+    },
+    "sfxVolume": 100,
+    "screenshotCaptureOnRelease": true,
+    "quickactions": true,
+    "dailyPing": true
+  },
+  "syspanel": {
+    "clipExpandProgress": 0,
+    "clipExpanded": false,
+    "clipState": 1
+  },
+  "bar": {
+    "position": "top",
+    "width": 100,
+    "opacity": 100,
+    "style": "fill",
+    "time": {
+      "format": "HH:mm:ss"
+    },
+    "autohide": false,
+    "autohideTimeout": 1000,
+    "modules": {
+      "left": [
+        "left",
+        "workspaces",
+        "vis",
+        "media"
+      ],
+      "center": [
+        [
+          "timedate",
+          "info",
+          "weather"
+        ]
+      ],
+      "right": [
+        "tray",
+        [
+          "wifi",
+          "bt",
+          "vol",
+          "bat"
+        ]
+      ]
+    },
+    "distinctPills": false,
+    "groupColors": {
+      "g_timedate": "#80d4db",
+      "g_kb": "#374764",
+      "g_wifi": "#c8cc78"
+    },
+    "workspacesStyle": "pills",
+    "timeShowDate": true,
+    "timeStyle": "material",
+    "hideEmptyWorkspaces": false,
+    "height": 36,
+    "centerByEdges": true,
+    "menuStyle": "icon",
+    "menuShowLauncher": true,
+    "visBarCount": 20,
+    "visAlignment": "center",
+    "visContinuous": false,
+    "sysmonStyle": "wave",
+    "sysmonStats": [
+      "cpu",
+      "ram",
+      "temp"
+    ],
+    "batShowPercent": true,
+    "batShowIcon": true,
+    "batStyle": "text",
+    "wifiStyle": "text",
+    "btStyle": "text",
+    "volStyle": "text",
+    "btShowName": true,
+    "kbStyle": "text",
+    "mediaInfoMode": "author",
+    "mediaWidth": 120,
+    "mediaShowIcon": true,
+    "mediaShowControls": true,
+    "menuItems": [
+      "settings",
+      "launcher",
+      "nightlight"
+    ],
+    "mediaHideWhenIdle": true,
+    "workspaces": {
+      "perMonitorNumbering": false,
+      "monitors": {
+        "HDMI-A-1": {
+          "first": 1,
+          "count": 10
+        },
+        "eDP-1": {
+          "first": 11,
+          "count": 10
+        }
+      }
+    },
+    "workspacesAccent": "mauve"
+  },
+  "theme": {
+    "fontFamily": "Adwaita Sans",
+    "borderRadius": 10,
+    "activePreset": "Matugen",
+    "matugen": true,
+    "colors": {
+      "base": "#181616",
+      "blue": "#658594",
+      "crust": "#0d0c0c",
+      "green": "#8a9a86",
+      "mantle": "#121010",
+      "maroon": "#b4637a",
+      "mauve": "#938aa9",
+      "overlay0": "#625e5a",
+      "overlay1": "#7a8382",
+      "overlay2": "#8a8980",
+      "peach": "#e6238b",
+      "pink": "#d27e99",
+      "red": "#c4746e",
+      "sapphire": "#7aa89f",
+      "subtext0": "#7a8382",
+      "subtext1": "#a6a69c",
+      "surface0": "#221f22",
+      "surface1": "#2a282a",
+      "surface2": "#363646",
+      "teal": "#7aa89f",
+      "text": "#c5c9c5",
+      "yellow": "#c84053"
+    },
+    "blurBackground": true,
+    "blurStyle": "blur",
+    "elementOpacity": 63,
+    "apps": [
+      "btop",
+      "cava",
+      "fish",
+      "fzf",
+      "gtk",
+      "hyprland",
+      "kitty",
+      "lazygit",
+      "qt",
+      "rofi",
+      "tmux",
+      "yazi"
+    ],
+    "mode": "dark"
+  },
+  "idle": {
+    "enabled": true,
+    "actions": {
+      "dim": {
+        "id": "dim",
+        "timeout": 300,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": false,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "lock": {
+        "id": "lock",
+        "timeout": 500,
+        "enabled": false,
+        "respectInhibitors": true,
+        "mprisInhibit": false,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "dpms": {
+        "id": "dpms",
+        "timeout": 600,
+        "enabled": false,
+        "respectInhibitors": true,
+        "mprisInhibit": false,
+        "command": "",
+        "resumeCommand": "",
+        "isCustom": false
+      },
+      "suspend": {
+        "id": "suspend",
+        "name": "System Suspend",
+        "timeout": 1200,
+        "enabled": true,
+        "respectInhibitors": true,
+        "mprisInhibit": true,
+        "warningTimeout": 30,
+        "warningCommand": "",
+        "isCustom": false,
+        "command": "",
+        "resumeCommand": ""
+      }
+    },
+    "lockOnSleep": false
+  },
+  "notifications": {
+    "dnd": false,
+    "position": "bottom right",
+    "sound": true,
+    "soundFile": "/home/admin/.local/share/serpantinum/versions/2.7.3-ab9f149ba9aa/src/assets/sounds/notifications/Botanica.wav",
+    "horizontalPosition": 88,
+    "verticalPosition": 90
+  },
+  "display": {
+    "monitors": {
+      "eDP-1": {
+        "enabled": false,
+        "scale": 1,
+        "temperature": 15
+      },
+      "HDMI-A-1": {
+        "enabled": false,
+        "temperature": 20
+      }
+    }
+  },
+  "wallpaperDir": "/home/admin/Pictures/Wallpapers",
+  "widgets": {
+    "hideBarInRedactor": true
+  },
+  "launcher": {
+    "position": "top",
+    "width": 700,
+    "itemCount": 5,
+    "terminalCommand": "kitty -e",
+    "smartRanking": true,
+    "searchProvider": "duckduckgo"
+  },
+  "dock": {
+    "enabled": false,
+    "position": "bottom",
+    "onTop": true,
+    "elementSize": 46,
+    "floating": false,
+    "opacity": 100,
+    "exclusive": false,
+    "autohide": false,
+    "smartAutohide": true,
+    "autohideTimeout": 1000,
+    "editing": false,
+    "apps": [],
+    "overrideBoundsCorrection": false,
+    "enableScrolling": false,
+    "visibleElements": 7,
+    "hoverScale": 120,
+    "cascadeScale": false
+  },
+  "osd": {
+    "horizontalPosition": 50,
+    "verticalPosition": 90,
+    "orientation": "horizontal",
+    "showCapsLock": true,
+    "showNumLock": true,
+    "showAirplane": true,
+    "attachToBar": true
+  },
+  "lockscreen": {
+    "fingerprintEnabled": true,
+    "attemptLimitEnabled": false,
+    "passwordMaxAttempts": 5,
+    "fingerprintMaxAttempts": 5,
+    "backgroundMode": "follow",
+    "customBackground": "",
+    "promptBackdropMode": "wallpaper"
+  },
+  "wallpaperTransition": {
+    "mode": "custom",
+    "pool": [
+      "wipe",
+      "circle",
+      "swipe",
+      "clock"
+    ],
+    "effects": {
+      "fade": {
+        "duration": 1500
+      },
+      "wipe": {
+        "duration": 1600,
+        "orientation": "vertical"
+      },
+      "circle": {
+        "duration": 1600,
+        "origin": "center"
+      },
+      "swipe": {
+        "duration": 1600,
+        "direction": "random"
+      },
+      "paint": {
+        "duration": 2400
+      },
+      "wave": {
+        "duration": 1800,
+        "direction": "random"
+      },
+      "blinds": {
+        "duration": 1600,
+        "orientation": "random"
+      },
+      "clock": {
+        "duration": 1800,
+        "origin": "center"
+      },
+      "hex": {
+        "duration": 2000,
+        "size": 80
+      },
+      "ink": {
+        "duration": 3000
+      }
+    }
+  },
+  "weatherAlerts": {
+    "enabled": true,
+    "dailyForecast": true,
+    "governmentWarnings": true,
+    "quietHours": false,
+    "quietStart": 22,
+    "quietEnd": 5,
+    "rain_soon": true,
+    "snow_soon": true,
+    "heavy_rain": true,
+    "heavy_snow": true,
+    "thunderstorm": true,
+    "ice": true,
+    "fog": true,
+    "temp_rise": true,
+    "temp_drop": true,
+    "hot": true,
+    "cold": true,
+    "wind": true,
+    "uv": true,
+    "air_quality": true
+  },
+  "wallpaperPicker": {
+    "style": "gallery"
+  }
+}
+
